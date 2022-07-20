@@ -322,7 +322,7 @@ BuildRequires: %{?scl_prefix}annobin-plugin-gcc
 %define gcc_for_libraries %{?_scl_root}/usr/bin/gcc
 # Note - during GTS bootstrap it may be necessary to build the binutils without
 # annobin annotations.
-# %%undefine _annotated_build
+%undefine _annotated_build
 
 # Can be dropped once binutils-ld-read-only-script.patch is removed
 BuildRequires: bison
